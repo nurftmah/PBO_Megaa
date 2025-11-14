@@ -1,0 +1,34 @@
+C:\PBO shaila XI rpl 1\Mini Market\Mini Market\bin\Debug\net8.0-windows\Mini Market.exe
+C:\PBO shaila XI rpl 1\Mini Market\Mini Market\bin\Debug\net8.0-windows\Mini Market.deps.json
+C:\PBO shaila XI rpl 1\Mini Market\Mini Market\bin\Debug\net8.0-windows\Mini Market.runtimeconfig.json
+C:\PBO shaila XI rpl 1\Mini Market\Mini Market\bin\Debug\net8.0-windows\Mini Market.dll
+C:\PBO shaila XI rpl 1\Mini Market\Mini Market\bin\Debug\net8.0-windows\Mini Market.pdb
+C:\PBO shaila XI rpl 1\Mini Market\Mini Market\obj\Debug\net8.0-windows\Mini_Market.Properties.Resources.resources
+C:\PBO shaila XI rpl 1\Mini Market\Mini Market\obj\Debug\net8.0-windows\Mini Market.csproj.GenerateResource.cache
+C:\PBO shaila XI rpl 1\Mini Market\Mini Market\obj\Debug\net8.0-windows\Mini Market.GeneratedMSBuildEditorConfig.editorconfig
+C:\PBO shaila XI rpl 1\Mini Market\Mini Market\obj\Debug\net8.0-windows\Mini Market.AssemblyInfoInputs.cache
+C:\PBO shaila XI rpl 1\Mini Market\Mini Market\obj\Debug\net8.0-windows\Mini Market.AssemblyInfo.cs
+C:\PBO shaila XI rpl 1\Mini Market\Mini Market\obj\Debug\net8.0-windows\Mini Market.csproj.CoreCompileInputs.cache
+C:\PBO shaila XI rpl 1\Mini Market\Mini Market\obj\Debug\net8.0-windows\Mini Market.dll
+C:\PBO shaila XI rpl 1\Mini Market\Mini Market\obj\Debug\net8.0-windows\refint\Mini Market.dll
+C:\PBO shaila XI rpl 1\Mini Market\Mini Market\obj\Debug\net8.0-windows\Mini Market.pdb
+C:\PBO shaila XI rpl 1\Mini Market\Mini Market\obj\Debug\net8.0-windows\Mini Market.genruntimeconfig.cache
+C:\PBO shaila XI rpl 1\Mini Market\Mini Market\obj\Debug\net8.0-windows\ref\Mini Market.dll
+C:\PBO shaila XI rpl 1\Mini Market\Mini Market\obj\Debug\net8.0-windows\Mini_Market.MiniMarket.resources
+E:\PBO shaila XI rpl 1\Mini Market\Mini Market\bin\Debug\net8.0-windows\Mini Market.exe
+E:\PBO shaila XI rpl 1\Mini Market\Mini Market\bin\Debug\net8.0-windows\Mini Market.deps.json
+E:\PBO shaila XI rpl 1\Mini Market\Mini Market\bin\Debug\net8.0-windows\Mini Market.runtimeconfig.json
+E:\PBO shaila XI rpl 1\Mini Market\Mini Market\bin\Debug\net8.0-windows\Mini Market.dll
+E:\PBO shaila XI rpl 1\Mini Market\Mini Market\bin\Debug\net8.0-windows\Mini Market.pdb
+E:\PBO shaila XI rpl 1\Mini Market\Mini Market\obj\Debug\net8.0-windows\Mini_Market.MiniMarket.resources
+E:\PBO shaila XI rpl 1\Mini Market\Mini Market\obj\Debug\net8.0-windows\Mini_Market.Properties.Resources.resources
+E:\PBO shaila XI rpl 1\Mini Market\Mini Market\obj\Debug\net8.0-windows\Mini Market.csproj.GenerateResource.cache
+E:\PBO shaila XI rpl 1\Mini Market\Mini Market\obj\Debug\net8.0-windows\Mini Market.GeneratedMSBuildEditorConfig.editorconfig
+E:\PBO shaila XI rpl 1\Mini Market\Mini Market\obj\Debug\net8.0-windows\Mini Market.AssemblyInfoInputs.cache
+E:\PBO shaila XI rpl 1\Mini Market\Mini Market\obj\Debug\net8.0-windows\Mini Market.AssemblyInfo.cs
+E:\PBO shaila XI rpl 1\Mini Market\Mini Market\obj\Debug\net8.0-windows\Mini Market.csproj.CoreCompileInputs.cache
+E:\PBO shaila XI rpl 1\Mini Market\Mini Market\obj\Debug\net8.0-windows\Mini Market.dll
+E:\PBO shaila XI rpl 1\Mini Market\Mini Market\obj\Debug\net8.0-windows\refint\Mini Market.dll
+E:\PBO shaila XI rpl 1\Mini Market\Mini Market\obj\Debug\net8.0-windows\Mini Market.pdb
+E:\PBO shaila XI rpl 1\Mini Market\Mini Market\obj\Debug\net8.0-windows\Mini Market.genruntimeconfig.cache
+E:\PBO shaila XI rpl 1\Mini Market\Mini Market\obj\Debug\net8.0-windows\ref\Mini Market.dll
